@@ -24,6 +24,7 @@ namespace WindowsFormsApp2
             if (radioButton1.Checked == true) stud.ball += 1;
             Form5 f = new Form5(stud);
             f.ShowDialog();
+            this.Hide();
         }
     }
 }

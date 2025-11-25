@@ -22,6 +22,7 @@ namespace WindowsFormsApp2
         private void button1_Click(object sender, EventArgs e)
         {
             Application.Exit();
+            this.Hide();
         }
 
         private void Form5_Load(object sender, EventArgs e)

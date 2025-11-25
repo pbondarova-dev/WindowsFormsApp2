@@ -44,6 +44,7 @@ namespace WindowsFormsApp2
             }
             Form4 f = new Form4(st);
             f.ShowDialog();
+            this.Hide();
         }
     }
 }

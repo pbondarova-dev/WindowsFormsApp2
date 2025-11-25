@@ -25,6 +25,7 @@ namespace WindowsFormsApp2
             student.day = DateTime.Today;//текущая дата
             Form2 f = new Form2(student);
             f.ShowDialog();
+            this.Hide();
         }
     }
 }

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -21,7 +22,17 @@ namespace WindowsFormsApp2
 
         private void button1_Click(object sender, EventArgs e)
         {
-            Application.Exit();
+            //включаем поток данных для записи в файл
+            using (StreamWriter writer = new StreamWriter("out.txt", true))
+            {
+                //запись в файл
+                writer.WriteLine(stude.name);
+                writer.WriteLine(Convert.ToString(stude.ball));
+                writer.WriteLine(Convert.ToString(stude.day));
+                writer.WriteLine();
+                writer.Close();
+            }
+            Application.Exit();// закрыть приложение и все окна выгрузить
             this.Hide();
         }
 

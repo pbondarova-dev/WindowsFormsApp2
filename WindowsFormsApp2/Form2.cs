@@ -12,10 +12,11 @@ namespace WindowsFormsApp2
 {
     public partial class Form2 : Form
     {
-        public Form2()
+        Student s = new Student();
+        public Form2(Student student)
         {
             InitializeComponent();
+            this.s = student;
         }
-
     }
 }

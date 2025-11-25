@@ -12,9 +12,21 @@ namespace WindowsFormsApp2
 {
     public partial class Form5 : Form
     {
-        public Form5()
+        Student stude = new Student();
+        public Form5(Student stud)
         {
             InitializeComponent();
+            this.stude = stud;
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void Form5_Load(object sender, EventArgs e)
+        {
+            label2.Text = Convert.ToString(stude.ball);
         }
     }
 }

@@ -18,5 +18,12 @@ namespace WindowsFormsApp2
             InitializeComponent();
             this.stud = st;
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (radioButton1.Checked == true) stud.ball += 1;
+            Form5 f = new Form5(stud);
+            f.ShowDialog();
+        }
     }
 }

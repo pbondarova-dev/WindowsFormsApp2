@@ -22,18 +22,26 @@ namespace WindowsFormsApp2
 
         private void button1_Click(object sender, EventArgs e)
         {
-            st.ball = 0;
-            if (checkBox1.Checked == true|| checkBox2.Checked == true
-                || checkBox3.Checked == true) st.ball = 1;
-            else if (checkBox1.Checked == true && checkBox2.Checked == true 
-                && checkBox3.Checked == false|| checkBox1.Checked == true 
-                && checkBox2.Checked == false && checkBox3.Checked == true ||
-                checkBox1.Checked == false && checkBox2.Checked == true
-                && checkBox3.Checked == true) 
-                st.ball = 2;
-            else if (checkBox1.Checked == true && checkBox2.Checked == true
-                && checkBox3.Checked == true) st.ball = 3;
-            else st.ball = 0;
+            bool c1 = checkBox1.Checked;
+            bool c2 = checkBox2.Checked;
+            bool c3 = checkBox3.Checked;
+
+            if (!c1 && !c2 && !c3)
+            {
+                st.ball += 0;  // ничего не выбрано
+            }
+            else if (c1 && !c2 && !c3 || !c1 && c2 && !c3 || !c1 && !c2 && c3)
+            {
+                st.ball += 1;  // только один вариант
+            }
+            else if (c1 && c2 && !c3 || c1 && !c2 && c3 || !c1 && c2 && c3)
+            {
+                st.ball += 2;  // любые два варианта
+            }
+            else if (c1 && c2 && c3)
+            {
+                st.ball += 3;  // все три варианта
+            }
             Form4 f = new Form4(st);
             f.ShowDialog();
         }

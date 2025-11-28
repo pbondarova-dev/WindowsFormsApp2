@@ -32,8 +32,9 @@ namespace WindowsFormsApp2
                 writer.WriteLine();
                 writer.Close();
             }
-            Application.Exit();// закрыть приложение и все окна выгрузить
-            this.Hide();
+            this.Close();
+            Form1 f = new Form1();
+            f.Show();
         }
 
         private void Form5_Load(object sender, EventArgs e)

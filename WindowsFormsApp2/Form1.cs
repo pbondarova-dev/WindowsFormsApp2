@@ -27,7 +27,10 @@ namespace WindowsFormsApp2
             f.ShowDialog();
             this.Hide();
         }
-
+        private void Form1_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            Application.Exit();
+        }
         private void button2_Click(object sender, EventArgs e)
         {
             Student student = new Student();

@@ -27,5 +27,13 @@ namespace WindowsFormsApp2
             f.ShowDialog();
             this.Hide();
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Student student = new Student();
+            Form6 f = new Form6();
+            f.ShowDialog();
+            this.Hide();
+        }
     }
 }
